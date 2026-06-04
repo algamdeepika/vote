@@ -1,0 +1,6 @@
+{
+  "name": "Simple Notes",
+  "description": "An interactive full-stack voting and proposal dashboard utilizing Express, persistent JSON database storage, and live request-response transaction logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
